@@ -6,9 +6,9 @@ The system is designed for real-world applications where accurate angle detectio
 
 Below is an example of the system in operation.
 
-![Example Result](images/1.png)
-![Example Result](images/2.png)
-![Example Result](images/3.png)
+![Example Result](1.jpg)
+![Example Result](2.jpg)
+![Example Result](3.jpg)
 
 
 ## Features
